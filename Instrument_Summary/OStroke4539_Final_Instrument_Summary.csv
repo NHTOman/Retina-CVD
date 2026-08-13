@@ -1,0 +1,18 @@
+ID_for_exp,Retina_Pheno,ID_for_out,CVD,Initial_nsnp_after_clumping,Missing_nsnp_in_outcome,Matched_nsnp,Final_nsnp_new,Excluded_after_harmonisation,Palindromic_nsnp,Ambiguous_nsnp,Mean_F_final_instruments,Median_F_final_instruments,Minimum_F_final_instruments,Maximum_F_final_instruments,SNPs_with_F_below_10,Total_R2_final_instruments,Proxy_search_performed,Proxy_SNPs_used,ID_for_exp_original,Retina_Pheno_original,Exposure_information_corrected,Exposure_mapping_success
+GCST90446758,Retinal arterial temporal angle,GCST90104539,Overall stroke,22,1,21,21,0,4,0,48.601,36.645,29.812,126.649,0,0.01784066,FALSE,0,Retinal arterial temporal angle,exposure,TRUE,TRUE
+GCST90446759,Retinal venular temporal angle,GCST90104539,Overall stroke,11,0,11,11,0,1,0,66.842,35.687,30.559,309.169,0,0.01206625,FALSE,0,Retinal venular temporal angle,exposure,TRUE,TRUE
+GCST90446760,Retinal arteriolar tortuosity,GCST90104539,Overall stroke,84,3,81,76,5,11,5,75.778,49.41,29.782,319.25,0,0.08246696,FALSE,0,Retinal arteriolar tortuosity,exposure,TRUE,TRUE
+GCST90446761,Retinal venular tortuosity,GCST90104539,Overall stroke,43,2,41,41,0,4,0,75.443,40.898,30.506,898.665,0,0.04405265,FALSE,0,Retinal venular tortuosity,exposure,TRUE,TRUE
+GCST90446762,Retinal ratio tortuosity,GCST90104539,Overall stroke,52,1,51,49,2,7,2,60.55,38.922,30.193,208.942,0,0.0430463,FALSE,0,Retinal ratio tortuosity,exposure,TRUE,TRUE
+GCST90446763,Central retinal arteriolar equivalent,GCST90104539,Overall stroke,6,0,6,6,0,0,0,50.459,43.89,33.052,74.51,0,0.00410721,FALSE,0,Central retinal arteriolar equivalent,exposure,TRUE,TRUE
+GCST90446764,Central retinal vein equivalent,GCST90104539,Overall stroke,26,0,26,24,2,5,2,56.373,39.853,30.777,177.446,0,0.01821381,FALSE,0,Central retinal vein equivalent,exposure,TRUE,TRUE
+GCST90446765,Retinal ratio central retinal equivalent,GCST90104539,Overall stroke,7,0,7,7,0,0,0,78.062,51.625,40.061,160.617,0,0.00827285,FALSE,0,Retinal ratio central retinal equivalent,exposure,TRUE,TRUE
+GCST90446766,Retinal arterial diameter variability,GCST90104539,Overall stroke,14,0,14,14,0,2,0,48.434,35.825,29.783,155.002,0,0.00835638,FALSE,0,Retinal arterial diameter variability,exposure,TRUE,TRUE
+GCST90446767,Retinal venular diameter variability,GCST90104539,Overall stroke,29,1,28,26,2,5,2,74.008,46.266,31.143,218.882,0,0.02406043,FALSE,0,Retinal venular diameter variability,exposure,TRUE,TRUE
+GCST90446768,Retinal arterial vascular density,GCST90104539,Overall stroke,12,1,11,10,1,1,1,62.008,39.706,29.842,125.266,0,0.00663059,FALSE,0,Retinal arterial vascular density,exposure,TRUE,TRUE
+GCST90446769,Retinal venular vascular density,GCST90104539,Overall stroke,16,2,14,14,0,2,0,48.193,37.962,30.57,127.816,0,0.00799949,FALSE,0,Retinal venular vascular density,exposure,TRUE,TRUE
+GCST90446770,Retinal ratio vascular density,GCST90104539,Overall stroke,7,0,7,7,0,0,0,48.559,32.529,30.131,110.64,0,0.00436791,FALSE,0,Retinal ratio vascular density,exposure,TRUE,TRUE
+GCST90446771,Retinal arterial median diameter,GCST90104539,Overall stroke,17,2,15,14,1,2,1,25.541,23.614,20.902,36.852,0,0.00451833,FALSE,0,Retinal arterial median diameter,exposure,TRUE,TRUE
+GCST90446772,Retinal venular median diameter,GCST90104539,Overall stroke,4,1,3,3,0,0,0,39.318,42.868,31.946,43.14,0,0.00149884,FALSE,0,Retinal venular median diameter,exposure,TRUE,TRUE
+GCST90446773,Retinal ratio median diameter,GCST90104539,Overall stroke,13,1,12,12,0,0,0,28.601,23.93,21.49,74.453,0,0.00487047,FALSE,0,Retinal ratio median diameter,exposure,TRUE,TRUE
+GCST90446774,Retinal vasculature number of bifurcations,GCST90104539,Overall stroke,14,1,13,13,0,0,0,49.176,40.018,29.814,118.865,0,0.00683784,FALSE,0,Retinal vasculature number of bifurcations,exposure,TRUE,TRUE
